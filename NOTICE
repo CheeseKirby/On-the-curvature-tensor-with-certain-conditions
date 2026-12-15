@@ -1,0 +1,16 @@
+On the curvature tensor with certain conditions (MO 233094)
+
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Original Lean statement and proof by @AndrewG179, licensed under Apache-2.0.
+https://github.com/lefttosolve2/open-math-agents/pull/171751
+https://github.com/lefttosolve2/open-math-agents/blob/8c99acb962903b673d09893bdbe4f1ca27a85770/proofs/mo-233094.lean
+
+Shorter Lean proof by @CheeseKirby.
+https://github.com/CheeseKirby/open-math-agents/blob/732731c20c14d8ab6b2a2c488c9dca642198eeea/proofs/mo-233094.lean
+In this standalone version the target is defined as a proposition, the import
+is narrowed, and the proof is factored through a theorem with fewer assumptions.
+
+Original question by Amir Baghban on MathOverflow.
+https://mathoverflow.net/questions/233094

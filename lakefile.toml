@@ -1,0 +1,13 @@
+name = "curvature_tensor"
+defaultTargets = ["Curvature"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "OMAStatements"
+
+[[lean_lib]]
+name = "Curvature"
